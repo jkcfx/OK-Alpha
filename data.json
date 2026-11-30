@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1795991123,
+  "lastUpdated": 1796016782,
   "tokens": [
     {
       "chainId": 1,
@@ -305730,6 +305730,96 @@
       "symbol": "BNCc",
       "tag": "Group2",
       "tokenAddress": "0xb2000000000000000000008c1bad82fa061f818a"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42110,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796006356,
+      "symbol": "AAPc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000b576d2d93de1e93c8e"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42111,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796006356,
+      "symbol": "EXELc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000a396b64e3df80d5f0f"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42112,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796006356,
+      "symbol": "CRWDc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000a0de75786c9f8fc58c"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42113,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796006356,
+      "symbol": "BEAMc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000da21e7163dc02c0616"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42114,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796006356,
+      "symbol": "BWc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000f9274fe22c626373f2"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42115,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796012443,
+      "symbol": "TTWOB",
+      "tag": "Group2",
+      "tokenAddress": "0x253905a715d855c99661edc73261134eded405be"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42116,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796015132,
+      "symbol": "syrupUSDC",
+      "tag": "Group1",
+      "tokenAddress": "0xD503b0581aa504e75B345bF4Cb8c359D8D1a042f"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42117,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796015132,
+      "symbol": "syrupUSDT",
+      "tag": "Group1",
+      "tokenAddress": "0xD7f1eB70a6A471548a2fab5e0Af5Eb8CB289D547"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42118,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796015132,
+      "symbol": "syrupUSDG",
+      "tag": "Group1",
+      "tokenAddress": "0x2fD3eb40826fd396d6Fc24c2dCA83e5f56828faf"
     }
   ]
 }
