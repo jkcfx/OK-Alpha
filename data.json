@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796016782,
+  "lastUpdated": 1796071366,
   "tokens": [
     {
       "chainId": 1,
@@ -305820,6 +305820,36 @@
       "symbol": "syrupUSDG",
       "tag": "Group1",
       "tokenAddress": "0x2fD3eb40826fd396d6Fc24c2dCA83e5f56828faf"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42119,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796054250,
+      "symbol": "ZHIPUB",
+      "tag": "Group2",
+      "tokenAddress": "0xf4cb91b103f688bac64a97c9eb78253ac20b93a9"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42120,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796054250,
+      "symbol": "MINIMAXB",
+      "tag": "Group2",
+      "tokenAddress": "0xe5f1ac04227347fb57542e627c117c1e61b787ea"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42121,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796054250,
+      "symbol": "TENCENTB",
+      "tag": "Group2",
+      "tokenAddress": "0x05296f8ede17a56ff900213b5a973f280f94a599"
     }
   ]
 }
