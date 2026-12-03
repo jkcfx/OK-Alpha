@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796218045,
+  "lastUpdated": 1796319800,
   "tokens": [
     {
       "chainId": 1,
@@ -288597,7 +288597,7 @@
       "id": 40396,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1793333232,
-      "symbol": "hogc",
+      "symbol": "HOGc",
       "tag": "Group2",
       "tokenAddress": "0xb2000000000000000000001faa7fa5ef4184ede5"
     },
@@ -288607,7 +288607,7 @@
       "id": 40397,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1793333232,
-      "symbol": "flncc",
+      "symbol": "FLNCc",
       "tag": "Group2",
       "tokenAddress": "0xb200000000000000000000695b10dd3e1b0ea070"
     },
@@ -294027,7 +294027,7 @@
       "id": 40939,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1793761515,
-      "symbol": "alabc",
+      "symbol": "ALABc",
       "tag": "Group2",
       "tokenAddress": "0xb200000000000000000000476c5a355abe1a2794"
     },
@@ -294107,7 +294107,7 @@
       "id": 40947,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1793761515,
-      "symbol": "oustc",
+      "symbol": "OUSTc",
       "tag": "Group2",
       "tokenAddress": "0xb200000000000000000000314b9f5f580168766a"
     },
@@ -294147,7 +294147,7 @@
       "id": 40951,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1793761515,
-      "symbol": "teamc",
+      "symbol": "TEAMc",
       "tag": "Group2",
       "tokenAddress": "0xb2000000000000000000004217b9b4f6f6acb7b8"
     },
@@ -294357,7 +294357,7 @@
       "id": 40972,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1794276997,
-      "symbol": "rokc",
+      "symbol": "ROKc",
       "tag": "Group2",
       "tokenAddress": "0xb200000000000000000000252c42b75f49dacf59"
     },
@@ -294407,7 +294407,7 @@
       "id": 40977,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1794276997,
-      "symbol": "qbtsc",
+      "symbol": "QBTSc",
       "tag": "Group2",
       "tokenAddress": "0xb2000000000000000000000d46361d597f543d06"
     },
@@ -294427,7 +294427,7 @@
       "id": 40979,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1794276997,
-      "symbol": "amkrc",
+      "symbol": "AMKRc",
       "tag": "Group2",
       "tokenAddress": "0xb2000000000000000000002c8b0e3d7ff26f81a0"
     },
@@ -294437,7 +294437,7 @@
       "id": 40980,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1794276997,
-      "symbol": "figc",
+      "symbol": "FIGc",
       "tag": "Group2",
       "tokenAddress": "0xb2000000000000000000003fa80315bfd87efed8"
     },
@@ -294717,7 +294717,7 @@
       "id": 41008,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1794628977,
-      "symbol": "qxoc",
+      "symbol": "QXOc",
       "tag": "Group2",
       "tokenAddress": "0xb2000000000000000000000cd31253817b36f88a"
     },
@@ -294737,7 +294737,7 @@
       "id": 41010,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1794628977,
-      "symbol": "itc",
+      "symbol": "ITc",
       "tag": "Group2",
       "tokenAddress": "0xb20000000000000000000042cbbae483635c3774"
     },
@@ -305850,6 +305850,166 @@
       "symbol": "TENCENTB",
       "tag": "Group2",
       "tokenAddress": "0x05296f8ede17a56ff900213b5a973f280f94a599"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42122,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270861,
+      "symbol": "CIENc",
+      "tag": "Group2",
+      "tokenAddress": "0xb2000000000000000000008258e8647cea5f4a19"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42123,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270861,
+      "symbol": "CLFc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000bf75a42183508f2614"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42124,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270862,
+      "symbol": "CEGc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000da9874b62b55e791b5"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42125,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270862,
+      "symbol": "GLWc",
+      "tag": "Group2",
+      "tokenAddress": "0xb2000000000000000000008c06c1b3e7590ac982"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42126,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270862,
+      "symbol": "EMRc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000fcd9c2a4ee4a2b5481"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42127,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270862,
+      "symbol": "COPc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000ec622942b76a2d3b21"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42128,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270862,
+      "symbol": "HPEc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000d8aeccf70906ab125d"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42129,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270862,
+      "symbol": "HYMCc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000fbc17101e786511a5e"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42130,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270862,
+      "symbol": "KLACc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000dba9e310296c1066c0"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42131,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270862,
+      "symbol": "INFQc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000b387255897c96fa9b1"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42132,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270863,
+      "symbol": "KRMNc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000a70e43dff7acc203b0"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42133,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270863,
+      "symbol": "MDBc",
+      "tag": "Group2",
+      "tokenAddress": "0xb20000000000000000000086fffb23cbfbb1f1d8"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42134,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270863,
+      "symbol": "NTLAc",
+      "tag": "Group2",
+      "tokenAddress": "0xb20000000000000000000054a4a3659b55272125"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42135,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270863,
+      "symbol": "PATHc",
+      "tag": "Group2",
+      "tokenAddress": "0xb2000000000000000000006d02167c4864e72bd2"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42136,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270863,
+      "symbol": "QNTc",
+      "tag": "Group2",
+      "tokenAddress": "0xb2000000000000000000003963c3beaa3eba9bfc"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42137,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796270863,
+      "symbol": "REGNc",
+      "tag": "Group2",
+      "tokenAddress": "0xb2000000000000000000006377b3c06a3e3e9ae5"
     }
   ]
 }
