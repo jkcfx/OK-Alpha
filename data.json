@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796448729,
+  "lastUpdated": 1796489102,
   "tokens": [
     {
       "chainId": 1,
@@ -5076,7 +5076,7 @@
       "chainName": "ARBITRUM",
       "id": 2020,
       "lastModifiedBy": "admin",
-      "lastModifiedTime": 1764146300,
+      "lastModifiedTime": 1796463001,
       "symbol": "EURA",
       "tag": "Group1",
       "tokenAddress": "0xfa5ed56a203466cbbc2430a43c66b9d8723528e7"
