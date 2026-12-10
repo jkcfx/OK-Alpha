@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796868221,
+  "lastUpdated": 1796929658,
   "tokens": [
     {
       "chainId": 1,
@@ -5756,8 +5756,8 @@
       "chainName": "ETH",
       "id": 2090,
       "lastModifiedBy": "admin",
-      "lastModifiedTime": 1793511001,
-      "symbol": "CADC",
+      "lastModifiedTime": 1796869801,
+      "symbol": "CADC (Deprecated)",
       "tag": "Group1",
       "tokenAddress": "0xcadc0acd4b445166f12d2c07eac6e2544fbe2eef"
     },
@@ -308570,6 +308570,1986 @@
       "symbol": "wFURKWx",
       "tag": "Group2",
       "tokenAddress": "0x7756450806ef5902c67e4fe9187e28c54a7d63fb"
+    },
+    {
+      "chainId": 4663,
+      "chainName": "Robinhood",
+      "id": 42394,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890251,
+      "symbol": "KO",
+      "tag": "Group2",
+      "tokenAddress": "0xd938e7a9dfc827151815f0caa2da82dca01de137"
+    },
+    {
+      "chainId": 4663,
+      "chainName": "Robinhood",
+      "id": 42395,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890251,
+      "symbol": "DASH",
+      "tag": "Group2",
+      "tokenAddress": "0x9ceed531991d5c04c69a2497056c4b3e984bca4d"
+    },
+    {
+      "chainId": 4663,
+      "chainName": "Robinhood",
+      "id": 42396,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890251,
+      "symbol": "DPZ",
+      "tag": "Group2",
+      "tokenAddress": "0x999129f011665f03516186bbf1a61476bc531323"
+    },
+    {
+      "chainId": 4663,
+      "chainName": "Robinhood",
+      "id": 42397,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890251,
+      "symbol": "MNST",
+      "tag": "Group2",
+      "tokenAddress": "0x22d8e3b004288da6da60195a17031eba47d537e7"
+    },
+    {
+      "chainId": 4663,
+      "chainName": "Robinhood",
+      "id": 42398,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890251,
+      "symbol": "CMG",
+      "tag": "Group2",
+      "tokenAddress": "0x677406e6d47a78dd9416cad79d93f8551282e5f6"
+    },
+    {
+      "chainId": 4663,
+      "chainName": "Robinhood",
+      "id": 42399,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890251,
+      "symbol": "SBUX",
+      "tag": "Group2",
+      "tokenAddress": "0x176cde2a6ae48dc6af7c3b6fff52b3f15cdda6d2"
+    },
+    {
+      "chainId": 4663,
+      "chainName": "Robinhood",
+      "id": 42400,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890251,
+      "symbol": "PEP",
+      "tag": "Group2",
+      "tokenAddress": "0x9b9c7ef9f0831dd4af6de6c525a04a792d577cc4"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42401,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890252,
+      "symbol": "MRCYc",
+      "tag": "Group2",
+      "tokenAddress": "0xb2000000000000000000002367b60cad6aad1575"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42402,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "HYUNDx",
+      "tag": "Group2",
+      "tokenAddress": "0xb5702a8a3f088bf24c76221787af05601faa3320"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42403,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "KBLAMx",
+      "tag": "Group2",
+      "tokenAddress": "0xcebd596d48f16453590b8ecd3b6ad1a63855be6a"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42404,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "PETRCHx",
+      "tag": "Group2",
+      "tokenAddress": "0x43a522950fdaa25cd78704de5c2435bc5d400935"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42405,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "LGESLx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a1ed6cf09e5acbcceb3dabeaf04be6604aaf9f0"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42406,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "LGELCx",
+      "tag": "Group2",
+      "tokenAddress": "0x9af68930279f14d81c5cdafb98e1fab0d49ac38a"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42407,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "HYUNDx",
+      "tag": "Group2",
+      "tokenAddress": "0xb5702a8a3f088bf24c76221787af05601faa3320"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42408,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "NAVERx",
+      "tag": "Group2",
+      "tokenAddress": "0x3db2ca882fd1e05e4af5bc269760aef8e73f5d3b"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42409,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "KAKAOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4addfdf1fe52eefefb987609c5c7bacd74d146bf"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42410,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "HYUNDx",
+      "tag": "Group2",
+      "tokenAddress": "0xb5702a8a3f088bf24c76221787af05601faa3320"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42411,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "BEONEx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d3f85762391417703e700e7d6898b53f49f6926"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42412,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "WXAPTx",
+      "tag": "Group2",
+      "tokenAddress": "0x756770b0970095c29c20ca84479e8c7a1fadf738"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42413,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "BEONEx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d3f85762391417703e700e7d6898b53f49f6926"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42414,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "PETRCHx",
+      "tag": "Group2",
+      "tokenAddress": "XswdQyQixsY7KWSGD25fjtjfwSoFHHsg8uiGMpageNh"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42415,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "PETRCHx",
+      "tag": "Group2",
+      "tokenAddress": "0x43a522950fdaa25cd78704de5c2435bc5d400935"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42416,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "BEONEx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d3f85762391417703e700e7d6898b53f49f6926"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42417,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "BEONEx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d3f85762391417703e700e7d6898b53f49f6926"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42418,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "SMSNGx",
+      "tag": "Group2",
+      "tokenAddress": "0x5c84ea6b72102f321e1109b71235236d4043e999"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42419,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "KBLAMx",
+      "tag": "Group2",
+      "tokenAddress": "0xcebd596d48f16453590b8ecd3b6ad1a63855be6a"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42420,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "KAKAOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4addfdf1fe52eefefb987609c5c7bacd74d146bf"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42421,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "WXAPTx",
+      "tag": "Group2",
+      "tokenAddress": "0x756770b0970095c29c20ca84479e8c7a1fadf738"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42422,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "LGESLx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a1ed6cf09e5acbcceb3dabeaf04be6604aaf9f0"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42423,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "KAKAOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4addfdf1fe52eefefb987609c5c7bacd74d146bf"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42424,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "HANMSx",
+      "tag": "Group2",
+      "tokenAddress": "0x08f826eb6896f910c0b860e33cd5839cc7a76739"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42425,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "KAKAOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4addfdf1fe52eefefb987609c5c7bacd74d146bf"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42426,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890255,
+      "symbol": "NAVERx",
+      "tag": "Group2",
+      "tokenAddress": "0x3db2ca882fd1e05e4af5bc269760aef8e73f5d3b"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42427,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "HANWHAx",
+      "tag": "Group2",
+      "tokenAddress": "0xfc5c32b62688926fad1a45b5cc2348cdab386e35"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42428,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "HYUNDx",
+      "tag": "Group2",
+      "tokenAddress": "0xb5702a8a3f088bf24c76221787af05601faa3320"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42429,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "NAVERx",
+      "tag": "Group2",
+      "tokenAddress": "0x3db2ca882fd1e05e4af5bc269760aef8e73f5d3b"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42430,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "NAVERx",
+      "tag": "Group2",
+      "tokenAddress": "0x3db2ca882fd1e05e4af5bc269760aef8e73f5d3b"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42431,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "PETRCHx",
+      "tag": "Group2",
+      "tokenAddress": "0x43a522950fdaa25cd78704de5c2435bc5d400935"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42432,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "LGELCx",
+      "tag": "Group2",
+      "tokenAddress": "XsgTt83DedxHPTkpUkdrtiUfBSKpE7bos7HJ4MUheGS"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42433,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "LGESLx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a1ed6cf09e5acbcceb3dabeaf04be6604aaf9f0"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42434,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "HDKSOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a86516426a556e6b603ebab44d8ed60e356bc80"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42435,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "BEONEx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d3f85762391417703e700e7d6898b53f49f6926"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42436,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "WXAPTx",
+      "tag": "Group2",
+      "tokenAddress": "XsR6TFYY6ndQeoLS1XAX8tjPF2t1xYQDAzRYESfGK7y"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42437,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "PETRCHx",
+      "tag": "Group2",
+      "tokenAddress": "0x43a522950fdaa25cd78704de5c2435bc5d400935"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42438,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "NAVERx",
+      "tag": "Group2",
+      "tokenAddress": "0x3db2ca882fd1e05e4af5bc269760aef8e73f5d3b"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42439,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "WXAPTx",
+      "tag": "Group2",
+      "tokenAddress": "0x756770b0970095c29c20ca84479e8c7a1fadf738"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42440,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "LGESLx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a1ed6cf09e5acbcceb3dabeaf04be6604aaf9f0"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42441,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "HANWHAx",
+      "tag": "Group2",
+      "tokenAddress": "0xfc5c32b62688926fad1a45b5cc2348cdab386e35"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42442,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "LGESLx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a1ed6cf09e5acbcceb3dabeaf04be6604aaf9f0"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42443,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "LGCHEx",
+      "tag": "Group2",
+      "tokenAddress": "0xd5e855468dfa3af393cfb2fe9f6ed36179a72276"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42444,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "NAVERx",
+      "tag": "Group2",
+      "tokenAddress": "0x3db2ca882fd1e05e4af5bc269760aef8e73f5d3b"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42445,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "NAVERx",
+      "tag": "Group2",
+      "tokenAddress": "0x3db2ca882fd1e05e4af5bc269760aef8e73f5d3b"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42446,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "CMOBIx",
+      "tag": "Group2",
+      "tokenAddress": "0x6eefeadfb05dc0bb47827c191b4ce50b62be0521"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42447,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "SKINCx",
+      "tag": "Group2",
+      "tokenAddress": "0xd76c367c8cbdd0829ba71d9f44f9f9f35c80d275"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42448,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "KBLAMx",
+      "tag": "Group2",
+      "tokenAddress": "XsSLd5P4Cxp6KoZExfQ5S2kKck7aJ7j1aSNGZJawe1R"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42449,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "KBLAMx",
+      "tag": "Group2",
+      "tokenAddress": "0xcebd596d48f16453590b8ecd3b6ad1a63855be6a"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42450,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "CMOBIx",
+      "tag": "Group2",
+      "tokenAddress": "0x6eefeadfb05dc0bb47827c191b4ce50b62be0521"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42451,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "CNOOCx",
+      "tag": "Group2",
+      "tokenAddress": "0xff7b7c9d672fd1ca5ce85b3977ac9ccb01e2d986"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42452,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "KAKAOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4addfdf1fe52eefefb987609c5c7bacd74d146bf"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42453,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "KAKAOx",
+      "tag": "Group2",
+      "tokenAddress": "XskVEjTNVfVkLtc1bFoU3Rm5o6WzDL1aXVBBHtrpNBg"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42454,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "SMEMCx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d025dd801d708d5782eed07a8e3ae29fc22c0e6"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42455,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "NAVERx",
+      "tag": "Group2",
+      "tokenAddress": "0x3db2ca882fd1e05e4af5bc269760aef8e73f5d3b"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42456,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "HYUNDx",
+      "tag": "Group2",
+      "tokenAddress": "0xb5702a8a3f088bf24c76221787af05601faa3320"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42457,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "BEONEx",
+      "tag": "Group2",
+      "tokenAddress": "XsYoFGfijTHkmsFvTz2jwZh4557NqNUDBSUfbUpQXFn"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42458,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "KBLAMx",
+      "tag": "Group2",
+      "tokenAddress": "0xcebd596d48f16453590b8ecd3b6ad1a63855be6a"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42459,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "HANMSx",
+      "tag": "Group2",
+      "tokenAddress": "XsZDYcASzCQ9UUna6n3oW1MeBzTi1a3ipbpfTvgrLN5"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42460,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "KBLAMx",
+      "tag": "Group2",
+      "tokenAddress": "0xcebd596d48f16453590b8ecd3b6ad1a63855be6a"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42461,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "CNOOCx",
+      "tag": "Group2",
+      "tokenAddress": "0xff7b7c9d672fd1ca5ce85b3977ac9ccb01e2d986"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42462,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "HDKSOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a86516426a556e6b603ebab44d8ed60e356bc80"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42463,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "KBLAMx",
+      "tag": "Group2",
+      "tokenAddress": "0xcebd596d48f16453590b8ecd3b6ad1a63855be6a"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42464,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "HANWHAx",
+      "tag": "Group2",
+      "tokenAddress": "0xfc5c32b62688926fad1a45b5cc2348cdab386e35"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42465,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "HDKSOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a86516426a556e6b603ebab44d8ed60e356bc80"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42466,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "BEONEx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d3f85762391417703e700e7d6898b53f49f6926"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42467,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "HDKSOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a86516426a556e6b603ebab44d8ed60e356bc80"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42468,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "LIAUTOx",
+      "tag": "Group2",
+      "tokenAddress": "0x089a6920ab1b52f7711461e5f2231f14cbd51152"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42469,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "HYUNDx",
+      "tag": "Group2",
+      "tokenAddress": "0xb5702a8a3f088bf24c76221787af05601faa3320"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42470,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "PETRCHx",
+      "tag": "Group2",
+      "tokenAddress": "0x43a522950fdaa25cd78704de5c2435bc5d400935"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42471,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "CNOOCx",
+      "tag": "Group2",
+      "tokenAddress": "0xff7b7c9d672fd1ca5ce85b3977ac9ccb01e2d986"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42472,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "CMOBIx",
+      "tag": "Group2",
+      "tokenAddress": "0x6eefeadfb05dc0bb47827c191b4ce50b62be0521"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42473,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "CMOBIx",
+      "tag": "Group2",
+      "tokenAddress": "0x6eefeadfb05dc0bb47827c191b4ce50b62be0521"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42474,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "SMEMCx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d025dd801d708d5782eed07a8e3ae29fc22c0e6"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42475,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "HDKSOx",
+      "tag": "Group2",
+      "tokenAddress": "XsUBu1GmKi1AsgiPwpQycFxj7kp6icuYdKvt78eb8s9"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42476,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "CNOOCx",
+      "tag": "Group2",
+      "tokenAddress": "0xff7b7c9d672fd1ca5ce85b3977ac9ccb01e2d986"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42477,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "KAKAOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4addfdf1fe52eefefb987609c5c7bacd74d146bf"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42478,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "HANWHAx",
+      "tag": "Group2",
+      "tokenAddress": "0xfc5c32b62688926fad1a45b5cc2348cdab386e35"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42479,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "KAKAOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4addfdf1fe52eefefb987609c5c7bacd74d146bf"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42480,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "HDKSOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a86516426a556e6b603ebab44d8ed60e356bc80"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42481,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "LGCHEx",
+      "tag": "Group2",
+      "tokenAddress": "0xd5e855468dfa3af393cfb2fe9f6ed36179a72276"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42482,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "SKINCx",
+      "tag": "Group2",
+      "tokenAddress": "0xd76c367c8cbdd0829ba71d9f44f9f9f35c80d275"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42483,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "CNOOCx",
+      "tag": "Group2",
+      "tokenAddress": "0xff7b7c9d672fd1ca5ce85b3977ac9ccb01e2d986"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42484,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890256,
+      "symbol": "LGCHEx",
+      "tag": "Group2",
+      "tokenAddress": "0xd5e855468dfa3af393cfb2fe9f6ed36179a72276"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42485,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "SKINCx",
+      "tag": "Group2",
+      "tokenAddress": "0xd76c367c8cbdd0829ba71d9f44f9f9f35c80d275"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42486,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "LIAUTOx",
+      "tag": "Group2",
+      "tokenAddress": "0x089a6920ab1b52f7711461e5f2231f14cbd51152"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42487,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "CMOBIx",
+      "tag": "Group2",
+      "tokenAddress": "0x6eefeadfb05dc0bb47827c191b4ce50b62be0521"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42488,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "SMEMCx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d025dd801d708d5782eed07a8e3ae29fc22c0e6"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42489,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "LGESLx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a1ed6cf09e5acbcceb3dabeaf04be6604aaf9f0"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42490,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "LGCHEx",
+      "tag": "Group2",
+      "tokenAddress": "0xd5e855468dfa3af393cfb2fe9f6ed36179a72276"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42491,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "HDKSOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a86516426a556e6b603ebab44d8ed60e356bc80"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42492,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "SMSNGx",
+      "tag": "Group2",
+      "tokenAddress": "Xsz3VwF4E9j8WsmQpmiPTfu6abtVw7iAmZm8nVrEWGr"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42493,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "HANWHAx",
+      "tag": "Group2",
+      "tokenAddress": "0xfc5c32b62688926fad1a45b5cc2348cdab386e35"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42494,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "CNOOCx",
+      "tag": "Group2",
+      "tokenAddress": "0xff7b7c9d672fd1ca5ce85b3977ac9ccb01e2d986"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42495,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "HANWHAx",
+      "tag": "Group2",
+      "tokenAddress": "0xfc5c32b62688926fad1a45b5cc2348cdab386e35"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42496,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "SMEMCx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d025dd801d708d5782eed07a8e3ae29fc22c0e6"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42497,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "LGESLx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a1ed6cf09e5acbcceb3dabeaf04be6604aaf9f0"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42498,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "LGCHEx",
+      "tag": "Group2",
+      "tokenAddress": "0xd5e855468dfa3af393cfb2fe9f6ed36179a72276"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42499,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "HYUNDx",
+      "tag": "Group2",
+      "tokenAddress": "0xb5702a8a3f088bf24c76221787af05601faa3320"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42500,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "NAVERx",
+      "tag": "Group2",
+      "tokenAddress": "XsjgVL8nmjSwphWtAUkP1AVSK39MUKfXiLaLzDwSvMU"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42501,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "HANWHAx",
+      "tag": "Group2",
+      "tokenAddress": "XsGRbpuKki75GEyxBqoNP9GFvmKFn2j6Mb9xkcHjxk9"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42502,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "HDKSOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a86516426a556e6b603ebab44d8ed60e356bc80"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42503,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "PETRCHx",
+      "tag": "Group2",
+      "tokenAddress": "0x43a522950fdaa25cd78704de5c2435bc5d400935"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42504,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "HANWHAx",
+      "tag": "Group2",
+      "tokenAddress": "0xfc5c32b62688926fad1a45b5cc2348cdab386e35"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42505,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "PETRCHx",
+      "tag": "Group2",
+      "tokenAddress": "0x43a522950fdaa25cd78704de5c2435bc5d400935"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42506,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "SMEMCx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d025dd801d708d5782eed07a8e3ae29fc22c0e6"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42507,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "LGCHEx",
+      "tag": "Group2",
+      "tokenAddress": "0xd5e855468dfa3af393cfb2fe9f6ed36179a72276"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42508,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "HYUNDx",
+      "tag": "Group2",
+      "tokenAddress": "XsGhA8cZPSQ1Nes7J3AQ3Nc73V1HLbM9itCqNaEQaEM"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42509,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "SKINCx",
+      "tag": "Group2",
+      "tokenAddress": "0xd76c367c8cbdd0829ba71d9f44f9f9f35c80d275"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42510,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "SKINCx",
+      "tag": "Group2",
+      "tokenAddress": "0xd76c367c8cbdd0829ba71d9f44f9f9f35c80d275"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42511,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "SKINCx",
+      "tag": "Group2",
+      "tokenAddress": "0xd76c367c8cbdd0829ba71d9f44f9f9f35c80d275"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42512,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "SMSNGx",
+      "tag": "Group2",
+      "tokenAddress": "0x5c84ea6b72102f321e1109b71235236d4043e999"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42513,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "HANMSx",
+      "tag": "Group2",
+      "tokenAddress": "0x08f826eb6896f910c0b860e33cd5839cc7a76739"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42514,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "LIAUTOx",
+      "tag": "Group2",
+      "tokenAddress": "0x089a6920ab1b52f7711461e5f2231f14cbd51152"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42515,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "SKINCx",
+      "tag": "Group2",
+      "tokenAddress": "0xd76c367c8cbdd0829ba71d9f44f9f9f35c80d275"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42516,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "CMOBIx",
+      "tag": "Group2",
+      "tokenAddress": "0x6eefeadfb05dc0bb47827c191b4ce50b62be0521"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42517,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "SMEMCx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d025dd801d708d5782eed07a8e3ae29fc22c0e6"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42518,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "SKINCx",
+      "tag": "Group2",
+      "tokenAddress": "Xs7FC6ZforDnjtPnUYmFPVnZBPMa9vp1MjKxjvXGt1X"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42519,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "LIAUTOx",
+      "tag": "Group2",
+      "tokenAddress": "0x089a6920ab1b52f7711461e5f2231f14cbd51152"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42520,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "LIAUTOx",
+      "tag": "Group2",
+      "tokenAddress": "0x089a6920ab1b52f7711461e5f2231f14cbd51152"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42521,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "SMEMCx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d025dd801d708d5782eed07a8e3ae29fc22c0e6"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42522,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "LGCHEx",
+      "tag": "Group2",
+      "tokenAddress": "0xd5e855468dfa3af393cfb2fe9f6ed36179a72276"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42523,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "SMSNGx",
+      "tag": "Group2",
+      "tokenAddress": "0x5c84ea6b72102f321e1109b71235236d4043e999"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42524,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "KBLAMx",
+      "tag": "Group2",
+      "tokenAddress": "0xcebd596d48f16453590b8ecd3b6ad1a63855be6a"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42525,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "LGELCx",
+      "tag": "Group2",
+      "tokenAddress": "0x9af68930279f14d81c5cdafb98e1fab0d49ac38a"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42526,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "HANMSx",
+      "tag": "Group2",
+      "tokenAddress": "0x08f826eb6896f910c0b860e33cd5839cc7a76739"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42527,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "KBLAMx",
+      "tag": "Group2",
+      "tokenAddress": "0xcebd596d48f16453590b8ecd3b6ad1a63855be6a"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42528,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "LIAUTOx",
+      "tag": "Group2",
+      "tokenAddress": "0x089a6920ab1b52f7711461e5f2231f14cbd51152"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42529,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "CMOBIx",
+      "tag": "Group2",
+      "tokenAddress": "0x6eefeadfb05dc0bb47827c191b4ce50b62be0521"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42530,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "LGESLx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a1ed6cf09e5acbcceb3dabeaf04be6604aaf9f0"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42531,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "CMOBIx",
+      "tag": "Group2",
+      "tokenAddress": "0x6eefeadfb05dc0bb47827c191b4ce50b62be0521"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42532,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "PETRCHx",
+      "tag": "Group2",
+      "tokenAddress": "0x43a522950fdaa25cd78704de5c2435bc5d400935"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42533,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "HDKSOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a86516426a556e6b603ebab44d8ed60e356bc80"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42534,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "LGCHEx",
+      "tag": "Group2",
+      "tokenAddress": "XsSbxqTsUCvprWqGXYLWFU3szkzxtxjQ6ZMQHtPuCuP"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42535,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "CNOOCx",
+      "tag": "Group2",
+      "tokenAddress": "0xff7b7c9d672fd1ca5ce85b3977ac9ccb01e2d986"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42536,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "CMOBIx",
+      "tag": "Group2",
+      "tokenAddress": "XswPXjBU9pJXRHLK7YrKYDNd3WUDGB6hpUdUeWQqMs3"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42537,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "HANWHAx",
+      "tag": "Group2",
+      "tokenAddress": "0xfc5c32b62688926fad1a45b5cc2348cdab386e35"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42538,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "KBLAMx",
+      "tag": "Group2",
+      "tokenAddress": "0xcebd596d48f16453590b8ecd3b6ad1a63855be6a"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42539,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "HANWHAx",
+      "tag": "Group2",
+      "tokenAddress": "0xfc5c32b62688926fad1a45b5cc2348cdab386e35"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42540,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "CNOOCx",
+      "tag": "Group2",
+      "tokenAddress": "0xff7b7c9d672fd1ca5ce85b3977ac9ccb01e2d986"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42541,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890257,
+      "symbol": "KAKAOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4addfdf1fe52eefefb987609c5c7bacd74d146bf"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42542,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890258,
+      "symbol": "LGCHEx",
+      "tag": "Group2",
+      "tokenAddress": "0xd5e855468dfa3af393cfb2fe9f6ed36179a72276"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42543,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890258,
+      "symbol": "WXAPTx",
+      "tag": "Group2",
+      "tokenAddress": "0x756770b0970095c29c20ca84479e8c7a1fadf738"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42544,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890258,
+      "symbol": "LGELCx",
+      "tag": "Group2",
+      "tokenAddress": "0x9af68930279f14d81c5cdafb98e1fab0d49ac38a"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42545,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890258,
+      "symbol": "WXAPTx",
+      "tag": "Group2",
+      "tokenAddress": "0x756770b0970095c29c20ca84479e8c7a1fadf738"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42546,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890258,
+      "symbol": "LGELCx",
+      "tag": "Group2",
+      "tokenAddress": "0x9af68930279f14d81c5cdafb98e1fab0d49ac38a"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42547,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890258,
+      "symbol": "PETRCHx",
+      "tag": "Group2",
+      "tokenAddress": "0x43a522950fdaa25cd78704de5c2435bc5d400935"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42548,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890258,
+      "symbol": "WXAPTx",
+      "tag": "Group2",
+      "tokenAddress": "0x756770b0970095c29c20ca84479e8c7a1fadf738"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42549,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890258,
+      "symbol": "CNOOCx",
+      "tag": "Group2",
+      "tokenAddress": "0xff7b7c9d672fd1ca5ce85b3977ac9ccb01e2d986"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42550,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "LGCHEx",
+      "tag": "Group2",
+      "tokenAddress": "0xd5e855468dfa3af393cfb2fe9f6ed36179a72276"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42551,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "HANMSx",
+      "tag": "Group2",
+      "tokenAddress": "0x08f826eb6896f910c0b860e33cd5839cc7a76739"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42552,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "HYUNDx",
+      "tag": "Group2",
+      "tokenAddress": "0xb5702a8a3f088bf24c76221787af05601faa3320"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42553,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "LIAUTOx",
+      "tag": "Group2",
+      "tokenAddress": "0x089a6920ab1b52f7711461e5f2231f14cbd51152"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42554,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "SMEMCx",
+      "tag": "Group2",
+      "tokenAddress": "XsNhWNEwbypfE8kALgYXHpaxcHCv5Xw2s4UrB93rDgG"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42555,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "LGELCx",
+      "tag": "Group2",
+      "tokenAddress": "0x9af68930279f14d81c5cdafb98e1fab0d49ac38a"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42556,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "NAVERx",
+      "tag": "Group2",
+      "tokenAddress": "0x3db2ca882fd1e05e4af5bc269760aef8e73f5d3b"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42557,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "SMSNGx",
+      "tag": "Group2",
+      "tokenAddress": "0x5c84ea6b72102f321e1109b71235236d4043e999"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42558,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "SMSNGx",
+      "tag": "Group2",
+      "tokenAddress": "0x5c84ea6b72102f321e1109b71235236d4043e999"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42559,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "LGELCx",
+      "tag": "Group2",
+      "tokenAddress": "0x9af68930279f14d81c5cdafb98e1fab0d49ac38a"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42560,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "SMSNGx",
+      "tag": "Group2",
+      "tokenAddress": "0x5c84ea6b72102f321e1109b71235236d4043e999"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42561,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "HANMSx",
+      "tag": "Group2",
+      "tokenAddress": "0x08f826eb6896f910c0b860e33cd5839cc7a76739"
+    },
+    {
+      "chainId": 10,
+      "chainName": "OPTIMISM",
+      "id": 42562,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "HANMSx",
+      "tag": "Group2",
+      "tokenAddress": "0x08f826eb6896f910c0b860e33cd5839cc7a76739"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42563,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "SMEMCx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d025dd801d708d5782eed07a8e3ae29fc22c0e6"
+    },
+    {
+      "chainId": 1,
+      "chainName": "ETH",
+      "id": 42564,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "HANMSx",
+      "tag": "Group2",
+      "tokenAddress": "0x08f826eb6896f910c0b860e33cd5839cc7a76739"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42565,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "HANMSx",
+      "tag": "Group2",
+      "tokenAddress": "0x08f826eb6896f910c0b860e33cd5839cc7a76739"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42566,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "WXAPTx",
+      "tag": "Group2",
+      "tokenAddress": "0x756770b0970095c29c20ca84479e8c7a1fadf738"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42567,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "LIAUTOx",
+      "tag": "Group2",
+      "tokenAddress": "0x089a6920ab1b52f7711461e5f2231f14cbd51152"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42568,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "BEONEx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d3f85762391417703e700e7d6898b53f49f6926"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42569,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "BEONEx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d3f85762391417703e700e7d6898b53f49f6926"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42570,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "LIAUTOx",
+      "tag": "Group2",
+      "tokenAddress": "Xs24LMGJHKC8Ta7KaBLQjWLx5RUhb8G5a2HJuEX6reT"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42571,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "KAKAOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4addfdf1fe52eefefb987609c5c7bacd74d146bf"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42572,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "LIAUTOx",
+      "tag": "Group2",
+      "tokenAddress": "0x089a6920ab1b52f7711461e5f2231f14cbd51152"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42573,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "HYUNDx",
+      "tag": "Group2",
+      "tokenAddress": "0xb5702a8a3f088bf24c76221787af05601faa3320"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42574,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "BEONEx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d3f85762391417703e700e7d6898b53f49f6926"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42575,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "LGESLx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a1ed6cf09e5acbcceb3dabeaf04be6604aaf9f0"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42576,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "WXAPTx",
+      "tag": "Group2",
+      "tokenAddress": "0x756770b0970095c29c20ca84479e8c7a1fadf738"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42577,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "SMSNGx",
+      "tag": "Group2",
+      "tokenAddress": "0x5c84ea6b72102f321e1109b71235236d4043e999"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42578,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "LGELCx",
+      "tag": "Group2",
+      "tokenAddress": "0x9af68930279f14d81c5cdafb98e1fab0d49ac38a"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42579,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "CNOOCx",
+      "tag": "Group2",
+      "tokenAddress": "XsJuUp74tx8Hx9jUckKTTXYbtM99z99tK3zJLGgusHS"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42580,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "SKINCx",
+      "tag": "Group2",
+      "tokenAddress": "0xd76c367c8cbdd0829ba71d9f44f9f9f35c80d275"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42581,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "LGELCx",
+      "tag": "Group2",
+      "tokenAddress": "0x9af68930279f14d81c5cdafb98e1fab0d49ac38a"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42582,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "HANMSx",
+      "tag": "Group2",
+      "tokenAddress": "0x08f826eb6896f910c0b860e33cd5839cc7a76739"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42583,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "SKINCx",
+      "tag": "Group2",
+      "tokenAddress": "0xd76c367c8cbdd0829ba71d9f44f9f9f35c80d275"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42584,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "LGELCx",
+      "tag": "Group2",
+      "tokenAddress": "0x9af68930279f14d81c5cdafb98e1fab0d49ac38a"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42585,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "SMSNGx",
+      "tag": "Group2",
+      "tokenAddress": "0x5c84ea6b72102f321e1109b71235236d4043e999"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42586,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "HDKSOx",
+      "tag": "Group2",
+      "tokenAddress": "0x4a86516426a556e6b603ebab44d8ed60e356bc80"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42587,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "WXAPTx",
+      "tag": "Group2",
+      "tokenAddress": "0x756770b0970095c29c20ca84479e8c7a1fadf738"
+    },
+    {
+      "chainId": 5000,
+      "chainName": "Mantle",
+      "id": 42588,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "CMOBIx",
+      "tag": "Group2",
+      "tokenAddress": "0x6eefeadfb05dc0bb47827c191b4ce50b62be0521"
+    },
+    {
+      "chainId": 196,
+      "chainName": "X Layer",
+      "id": 42589,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "SMSNGx",
+      "tag": "Group2",
+      "tokenAddress": "0x5c84ea6b72102f321e1109b71235236d4043e999"
+    },
+    {
+      "chainId": 501,
+      "chainName": "SOLANA",
+      "id": 42590,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "LGESLx",
+      "tag": "Group2",
+      "tokenAddress": "XsKzWDL1tVu3gBUXiZsoNFzGqArHwRetVXsGAtFuY5C"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42591,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1796890259,
+      "symbol": "SMEMCx",
+      "tag": "Group2",
+      "tokenAddress": "0x8d025dd801d708d5782eed07a8e3ae29fc22c0e6"
     }
   ]
 }
