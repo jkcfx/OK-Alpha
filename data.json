@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797217325,
+  "lastUpdated": 1797279482,
   "tokens": [
     {
       "chainId": 1,
@@ -105,16 +105,6 @@
       "chainId": 59144,
       "chainName": "Linea",
       "id": 1409,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1765958402,
-      "symbol": "ETH",
-      "tag": "Group1",
-      "tokenAddress": "0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE"
-    },
-    {
-      "chainId": 81457,
-      "chainName": "Blast",
-      "id": 1410,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1765958402,
       "symbol": "ETH",
@@ -830,16 +820,6 @@
       "symbol": "WETH",
       "tag": "Group1",
       "tokenAddress": "0xe5d7c2a44ffddf6b295a15c148167daaaf5cf34f"
-    },
-    {
-      "chainId": 81457,
-      "chainName": "Blast",
-      "id": 1483,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1764146298,
-      "symbol": "WETH",
-      "tag": "Group1",
-      "tokenAddress": "0x4300000000000000000000000000000000000004"
     },
     {
       "chainId": 1,
@@ -1952,16 +1932,6 @@
       "tokenAddress": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a"
     },
     {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 1600,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1764146299,
-      "symbol": "ZETA",
-      "tag": "Group1",
-      "tokenAddress": "0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE"
-    },
-    {
       "chainId": 1,
       "chainName": "ETH",
       "id": 1601,
@@ -2240,16 +2210,6 @@
       "symbol": "lisUSD",
       "tag": "Group1",
       "tokenAddress": "0x0782b6d8c4551b9760e74c0545a9bcd90bdc41e5"
-    },
-    {
-      "chainId": 81457,
-      "chainName": "Blast",
-      "id": 1630,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1764146299,
-      "symbol": "USDB",
-      "tag": "Group1",
-      "tokenAddress": "0x4300000000000000000000000000000000000003"
     },
     {
       "chainId": 1,
@@ -4952,16 +4912,6 @@
       "tokenAddress": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a"
     },
     {
-      "chainId": 81457,
-      "chainName": "Blast",
-      "id": 2008,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1764146300,
-      "symbol": "USD+",
-      "tag": "Group1",
-      "tokenAddress": "0x4fee793d435c6d2c10c135983bb9d6d4fc7b9bbd"
-    },
-    {
       "chainId": 56,
       "chainName": "BSC",
       "id": 2009,
@@ -5030,16 +4980,6 @@
       "symbol": "MIM",
       "tag": "Group1",
       "tokenAddress": "0x4a3a6dd60a34bb2aba60d73b4c88315e9ceb6a3d"
-    },
-    {
-      "chainId": 81457,
-      "chainName": "Blast",
-      "id": 2016,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1764146300,
-      "symbol": "USDz",
-      "tag": "Group1",
-      "tokenAddress": "0x52056ed29fe015f4ba2e3b079d10c0b87f46e8c6"
     },
     {
       "chainId": 42161,
@@ -5260,16 +5200,6 @@
       "symbol": "GYD",
       "tag": "Group1",
       "tokenAddress": "0xca5d8f8a8d49439357d3cf46ca2e720702f132b8"
-    },
-    {
-      "chainId": 81457,
-      "chainName": "Blast",
-      "id": 2040,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1764146301,
-      "symbol": "DUSD",
-      "tag": "Group1",
-      "tokenAddress": "0x578122317baca7a3c7bb5301460d2f4f96e9394a"
     },
     {
       "chainId": 1,
@@ -6460,16 +6390,6 @@
       "symbol": "EURe",
       "tag": "Group1",
       "tokenAddress": "0xe0aea583266584dafbb3f9c3211d5588c73fea8d"
-    },
-    {
-      "chainId": 81457,
-      "chainName": "Blast",
-      "id": 2164,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1764146301,
-      "symbol": "MIM",
-      "tag": "Group1",
-      "tokenAddress": "0x76da31d7c9cbeae102aff34d3398bc450c8374c1"
     },
     {
       "chainId": 42161,
@@ -8640,46 +8560,6 @@
       "symbol": "aUSD",
       "tag": "Group1",
       "tokenAddress": "0xd2b4c9b0d70e3da1fbdd98f469bd02e77e12fc79"
-    },
-    {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 3370,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1764146303,
-      "symbol": "USDC.ETH",
-      "tag": "Group1",
-      "tokenAddress": "0x0cbe0df132a6c6b4a2974fa1b7fb953cf0cc798a"
-    },
-    {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 3371,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1764146303,
-      "symbol": "WZETA",
-      "tag": "Group1",
-      "tokenAddress": "0x5f0b1a82749cb4e2278ec87f8bf6b618dc71a8bf"
-    },
-    {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 3372,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1764146303,
-      "symbol": "USDT.ETH",
-      "tag": "Group1",
-      "tokenAddress": "0x7c8dda80bbbe1254a7aacf3219ebe1481c6e01d7"
-    },
-    {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 3373,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1764146303,
-      "symbol": "ETH.ETH",
-      "tag": "Group1",
-      "tokenAddress": "0xd97b1de3619ed2c6beb3860147e30ca8a7dc9891"
     },
     {
       "chainId": 8453,
@@ -11512,16 +11392,6 @@
       "tokenAddress": "0xeb466342c4d449bc9f53a865d5cb90586f405215"
     },
     {
-      "chainId": 81457,
-      "chainName": "Blast",
-      "id": 3687,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1765186338,
-      "symbol": "axlUSDC",
-      "tag": "Group1",
-      "tokenAddress": "0xeb466342c4d449bc9f53a865d5cb90586f405215"
-    },
-    {
       "chainId": 56,
       "chainName": "BSC",
       "id": 3688,
@@ -11792,16 +11662,6 @@
       "tokenAddress": "0x8d11ec38a3eb5e956b052f67da8bdc9bef8abf3e"
     },
     {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 3715,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1765187191,
-      "symbol": "USDT.BSC",
-      "tag": "Group1",
-      "tokenAddress": "0x91d4f0d54090df2d81e834c3c8ce71c6c865e79f"
-    },
-    {
       "chainId": 56,
       "chainName": "BSC",
       "id": 3716,
@@ -11810,16 +11670,6 @@
       "symbol": "USDC",
       "tag": "Group1",
       "tokenAddress": "0xb04906e95ab5d797ada81508115611fee694c2b3"
-    },
-    {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 3717,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1765187191,
-      "symbol": "USDC.BSC",
-      "tag": "Group1",
-      "tokenAddress": "0x05ba149a7bd6dc1f937fa9046a9e05c05f3b18b0"
     },
     {
       "chainId": 324,
@@ -11902,56 +11752,6 @@
       "tokenAddress": "0x0000206329b97db379d5e1bf586bbdb969c63274"
     },
     {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 3726,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1765187191,
-      "symbol": "USDC.SUI",
-      "tag": "Group1",
-      "tokenAddress": "0xe134d947644f90486c8106ee528b1cd3e54a385e"
-    },
-    {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 3727,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1765187191,
-      "symbol": "USDC.POL",
-      "tag": "Group1",
-      "tokenAddress": "0xfc9201f4116ae6b054722e10b98d904829b469c3"
-    },
-    {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 3728,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1765187191,
-      "symbol": "USDC.BASE",
-      "tag": "Group1",
-      "tokenAddress": "0x96152e6180e085fa57c7708e18af8f05e37b479d"
-    },
-    {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 3729,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1765187191,
-      "symbol": "USDT.POL",
-      "tag": "Group1",
-      "tokenAddress": "0xdbff6471a79e5374d771922f2194eccc42210b9f"
-    },
-    {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 3730,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1765187191,
-      "symbol": "USDT.SOL",
-      "tag": "Group1",
-      "tokenAddress": "0xee9cc614d03e7dbe994b514079f4914a605b4719"
-    },
-    {
       "chainId": 250,
       "chainName": "FTM",
       "id": 3731,
@@ -11960,46 +11760,6 @@
       "symbol": "USDC",
       "tag": "Group1",
       "tokenAddress": "0x28a92dde19d9989f39a49905d7c9c2fac7799bdf"
-    },
-    {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 3732,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1765187191,
-      "symbol": "USDC.SOL",
-      "tag": "Group1",
-      "tokenAddress": "0x8344d6f84d26f998fa070bbea6d2e15e359e2641"
-    },
-    {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 3733,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1765187191,
-      "symbol": "USDC.ARB",
-      "tag": "Group1",
-      "tokenAddress": "0x0327f0660525b15cdb8f1f5fbf0dd7cd5ba182ad"
-    },
-    {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 3734,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1765187191,
-      "symbol": "USDC.AVAX",
-      "tag": "Group1",
-      "tokenAddress": "0xa52ad01a1d62b408ffe06c2467439251da61e4a9"
-    },
-    {
-      "chainId": 7000,
-      "chainName": "Zeta",
-      "id": 3735,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1765187191,
-      "symbol": "USDT.ARB",
-      "tag": "Group1",
-      "tokenAddress": "0x0ca762fa958194795320635c11ff0c45c6412958"
     },
     {
       "chainId": 56,
@@ -12080,16 +11840,6 @@
       "symbol": "USDR",
       "tag": "Group1",
       "tokenAddress": "0x4ea40dcee961675683e0a2e1721bd49cb9bca913"
-    },
-    {
-      "chainId": 81457,
-      "chainName": "Blast",
-      "id": 3744,
-      "lastModifiedBy": "admin",
-      "lastModifiedTime": 1765187308,
-      "symbol": "USDe",
-      "tag": "Group1",
-      "tokenAddress": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
     },
     {
       "chainId": 56,
@@ -100126,7 +99876,7 @@
       "chainName": "ETH",
       "id": 21548,
       "lastModifiedBy": "admin",
-      "lastModifiedTime": 1788146989,
+      "lastModifiedTime": 1797235205,
       "symbol": "***",
       "tag": "Group2",
       "tokenAddress": "0x1050a5497a399a7fba0dc130e4c06984e6e52915"
@@ -100226,7 +99976,7 @@
       "chainName": "ETH",
       "id": 21558,
       "lastModifiedBy": "admin",
-      "lastModifiedTime": 1788146989,
+      "lastModifiedTime": 1797235205,
       "symbol": "***",
       "tag": "Group2",
       "tokenAddress": "0x11db1d82a16f94856b947ff5cd5e4045484591f1"
