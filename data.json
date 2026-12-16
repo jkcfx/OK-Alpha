@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797411885,
+  "lastUpdated": 1797453661,
   "tokens": [
     {
       "chainId": 1,
@@ -312390,6 +312390,96 @@
       "symbol": "BYDB",
       "tag": "Group2",
       "tokenAddress": "0xed207f059a40c220db06bce64f8a6f2bd288d28f"
+    },
+    {
+      "chainId": 143,
+      "chainName": "Monad",
+      "id": 42801,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1797434083,
+      "symbol": "CBOEx",
+      "tag": "Group2",
+      "tokenAddress": "0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff"
+    },
+    {
+      "chainId": 57073,
+      "chainName": "Ink",
+      "id": 42802,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1797434083,
+      "symbol": "CBOEx",
+      "tag": "Group2",
+      "tokenAddress": "0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42803,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1797434085,
+      "symbol": "ARTYc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000568e6b6a8096aa847c"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42804,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1797434086,
+      "symbol": "IAUc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000363b5ec76c4eddd308"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42805,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1797434086,
+      "symbol": "IEFAc",
+      "tag": "Group2",
+      "tokenAddress": "0xb2000000000000000000001462e04dd600c172fe"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42806,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1797434086,
+      "symbol": "IBITc",
+      "tag": "Group2",
+      "tokenAddress": "0xb20000000000000000000048be148e888f416cb7"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42807,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1797434086,
+      "symbol": "SGOVc",
+      "tag": "Group2",
+      "tokenAddress": "0xb2000000000000000000007f82332a8339284597"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42808,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1797434086,
+      "symbol": "IEMGc",
+      "tag": "Group2",
+      "tokenAddress": "0xb200000000000000000000e8b282538c6cdebdd7"
+    },
+    {
+      "chainId": 8453,
+      "chainName": "Base",
+      "id": 42809,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1797434086,
+      "symbol": "SLVc",
+      "tag": "Group2",
+      "tokenAddress": "0xb2000000000000000000007a1715f7c6cba6a3d9"
     }
   ]
 }
