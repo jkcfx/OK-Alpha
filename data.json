@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797974013,
+  "lastUpdated": 1797999538,
   "tokens": [
     {
       "chainId": 1,
@@ -313860,6 +313860,36 @@
       "symbol": "MUFGJPx",
       "tag": "Group2",
       "tokenAddress": "0x2fe983dc8d30b321e378e4e94c9932ae82a23681"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42948,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1797994394,
+      "symbol": "KUAISHOUB",
+      "tag": "Group2",
+      "tokenAddress": "0xe15ceacbd804f2e556761f8da71f7ce082b65bb6"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42949,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1797994394,
+      "symbol": "MEITUANB",
+      "tag": "Group2",
+      "tokenAddress": "0xd6ffd7a4b38abfbdfbadbdaadd1f8737df65a574"
+    },
+    {
+      "chainId": 56,
+      "chainName": "BSC",
+      "id": 42950,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1797994394,
+      "symbol": "NVDLB",
+      "tag": "Group2",
+      "tokenAddress": "0x7b0db77de2be91c91c7ee7622ffcd2b6e9bf57b1"
     }
   ]
 }
