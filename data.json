@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1797999538,
+  "lastUpdated": 1798039557,
   "tokens": [
     {
       "chainId": 1,
@@ -313890,6 +313890,36 @@
       "symbol": "NVDLB",
       "tag": "Group2",
       "tokenAddress": "0x7b0db77de2be91c91c7ee7622ffcd2b6e9bf57b1"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42951,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1798013865,
+      "symbol": "wVCXx",
+      "tag": "Group2",
+      "tokenAddress": "0xbe1d3660c0b234dca64572f806f045d5a1bef2e5"
+    },
+    {
+      "chainId": 42161,
+      "chainName": "ARBITRUM",
+      "id": 42952,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1798014647,
+      "symbol": "VCXx",
+      "tag": "Group2",
+      "tokenAddress": "0xbac2588d2272ff6e5826e2882042fa2926039cba"
+    },
+    {
+      "chainId": 70000080,
+      "chainName": "HYPE",
+      "id": 42953,
+      "lastModifiedBy": "admin",
+      "lastModifiedTime": 1798014647,
+      "symbol": "VCXx",
+      "tag": "Group2",
+      "tokenAddress": "0xbac2588d2272ff6e5826e2882042fa2926039cba"
     }
   ]
 }
