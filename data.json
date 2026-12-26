@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798295891,
+  "lastUpdated": 1798314756,
   "tokens": [
     {
       "chainId": 1,
@@ -6016,8 +6016,8 @@
       "chainName": "ETH",
       "id": 2124,
       "lastModifiedBy": "admin",
-      "lastModifiedTime": 1794484801,
-      "symbol": "***",
+      "lastModifiedTime": 1798311601,
+      "symbol": "DUSD",
       "tag": "Group1",
       "tokenAddress": "0xa48f322f8b3edff967629af79e027628b9dd1298"
     },
