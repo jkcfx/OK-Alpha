@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798545342,
+  "lastUpdated": 1798572621,
   "tokens": [
     {
       "chainId": 1,
@@ -3236,8 +3236,8 @@
       "chainName": "SOLANA",
       "id": 1839,
       "lastModifiedBy": "admin",
-      "lastModifiedTime": 1795505401,
-      "symbol": "***",
+      "lastModifiedTime": 1798547401,
+      "symbol": "YU",
       "tag": "Group1",
       "tokenAddress": "YUYAiJo8KVbnc6Fb6h3MnH2VGND4uGWDH4iLnw7DLEu"
     },
