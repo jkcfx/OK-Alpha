@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798592676,
+  "lastUpdated": 1798630197,
   "tokens": [
     {
       "chainId": 1,
@@ -99086,8 +99086,8 @@
       "chainName": "ETH",
       "id": 21469,
       "lastModifiedBy": "admin",
-      "lastModifiedTime": 1788147003,
-      "symbol": "***",
+      "lastModifiedTime": 1798596008,
+      "symbol": "wCRESPx",
       "tag": "Group2",
       "tokenAddress": "0x0413400f27bb493d528bced5545fc01bf1984ef2"
     },
@@ -99876,8 +99876,8 @@
       "chainName": "ETH",
       "id": 21548,
       "lastModifiedBy": "admin",
-      "lastModifiedTime": 1797235205,
-      "symbol": "***",
+      "lastModifiedTime": 1798596008,
+      "symbol": "wHKCGAx",
       "tag": "Group2",
       "tokenAddress": "0x1050a5497a399a7fba0dc130e4c06984e6e52915"
     },
@@ -99976,8 +99976,8 @@
       "chainName": "ETH",
       "id": 21558,
       "lastModifiedBy": "admin",
-      "lastModifiedTime": 1797235205,
-      "symbol": "***",
+      "lastModifiedTime": 1798596008,
+      "symbol": "wPSBOCx",
       "tag": "Group2",
       "tokenAddress": "0x11db1d82a16f94856b947ff5cd5e4045484591f1"
     },
@@ -100237,7 +100237,7 @@
       "id": 21584,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788146989,
-      "symbol": "***",
+      "symbol": "wCRESBx",
       "tag": "Group2",
       "tokenAddress": "0x17f60586c770ae4fbd96ba534c0c15794af76969"
     },
@@ -100267,7 +100267,7 @@
       "id": 21587,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788146989,
-      "symbol": "***",
+      "symbol": "wCLINSx",
       "tag": "Group2",
       "tokenAddress": "0x182e3d3d58f60a778b659bf1b8a02f16367b3408"
     },
@@ -101247,7 +101247,7 @@
       "id": 21685,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788146990,
-      "symbol": "***",
+      "symbol": "wCPETCx",
       "tag": "Group2",
       "tokenAddress": "0x2dc2f6e163fe29fb2726337eb96bb7a7af8b8ada"
     },
@@ -101567,7 +101567,7 @@
       "id": 21717,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788146990,
-      "symbol": "***",
+      "symbol": "wSNDSCx",
       "tag": "Group2",
       "tokenAddress": "0x350cc720909d119276d814906b6f7604e0293ae4"
     },
@@ -101987,7 +101987,7 @@
       "id": 21759,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788147378,
-      "symbol": "***",
+      "symbol": "wICBCx",
       "tag": "Group2",
       "tokenAddress": "0x3eea09bc5e37299bfa61011dbcba9d03ce724d0b"
     },
@@ -102717,7 +102717,7 @@
       "id": 21832,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788147378,
-      "symbol": "***",
+      "symbol": "wCOVELx",
       "tag": "Group2",
       "tokenAddress": "0x50d013c0bd523006fa335c58c93162ba05486b75"
     },
@@ -103277,7 +103277,7 @@
       "id": 21888,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788147379,
-      "symbol": "***",
+      "symbol": "wPICOx",
       "tag": "Group2",
       "tokenAddress": "0x5c45ea78a4e23754d8689f7f879922cac6d7c881"
     },
@@ -104337,7 +104337,7 @@
       "id": 21994,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788147379,
-      "symbol": "***",
+      "symbol": "wCMERPx",
       "tag": "Group2",
       "tokenAddress": "0x7401fb0efe268984dc9d2337199ef91d56cd6646"
     },
@@ -105337,7 +105337,7 @@
       "id": 22094,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788147819,
-      "symbol": "***",
+      "symbol": "wCHONGx",
       "tag": "Group2",
       "tokenAddress": "0x8d331a96f7bcc7d92bf71683772072aa8371756c"
     },
@@ -106827,7 +106827,7 @@
       "id": 22243,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788147820,
-      "symbol": "***",
+      "symbol": "wCMENDx",
       "tag": "Group2",
       "tokenAddress": "0xb24ad06e01359cd730b2927ff159acb641e96221"
     },
@@ -107227,7 +107227,7 @@
       "id": 22283,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788147820,
-      "symbol": "***",
+      "symbol": "wCTINSx",
       "tag": "Group2",
       "tokenAddress": "0xb9685467339eb2bace0839620d6a18ea7e85ef4a"
     },
@@ -107987,7 +107987,7 @@
       "id": 22359,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788147940,
-      "symbol": "***",
+      "symbol": "wCRESMx",
       "tag": "Group2",
       "tokenAddress": "0xcb17830af114014be6d4fbfbec0cd31f7525ba7b"
     },
@@ -108207,7 +108207,7 @@
       "id": 22381,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788147940,
-      "symbol": "***",
+      "symbol": "wCRESLx",
       "tag": "Group2",
       "tokenAddress": "0xce232aad2243291e5c8110083da9f03693ce649d"
     },
@@ -108307,7 +108307,7 @@
       "id": 22391,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788147940,
-      "symbol": "***",
+      "symbol": "wCCONBx",
       "tag": "Group2",
       "tokenAddress": "0xcf2e3e0200082c84b96c79e06f0a612b6db6abc3"
     },
@@ -108927,7 +108927,7 @@
       "id": 22453,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788147940,
-      "symbol": "***",
+      "symbol": "wCLONPx",
       "tag": "Group2",
       "tokenAddress": "0xdc857e8f144b848af4d714c82c5b8673ceed3b0f"
     },
@@ -108967,7 +108967,7 @@
       "id": 22457,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788147940,
-      "symbol": "***",
+      "symbol": "wBANKCx",
       "tag": "Group2",
       "tokenAddress": "0xdd5126d49b4c1e075c5b4249e289f1a00cc0a285"
     },
@@ -109737,7 +109737,7 @@
       "id": 22534,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788147940,
-      "symbol": "***",
+      "symbol": "wCSHEEx",
       "tag": "Group2",
       "tokenAddress": "0xf08e56c2254c2609e798b8a69f64273bd45cd5d6"
     },
@@ -122027,7 +122027,7 @@
       "id": 23763,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788763721,
-      "symbol": "***",
+      "symbol": "wCRESPx",
       "tag": "Group2",
       "tokenAddress": "0x0413400f27bb493d528bced5545fc01bf1984ef2"
     },
@@ -122817,7 +122817,7 @@
       "id": 23842,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788763721,
-      "symbol": "***",
+      "symbol": "wHKCGAx",
       "tag": "Group2",
       "tokenAddress": "0x1050a5497a399a7fba0dc130e4c06984e6e52915"
     },
@@ -122917,7 +122917,7 @@
       "id": 23852,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788763721,
-      "symbol": "***",
+      "symbol": "wPSBOCx",
       "tag": "Group2",
       "tokenAddress": "0x11db1d82a16f94856b947ff5cd5e4045484591f1"
     },
@@ -123177,7 +123177,7 @@
       "id": 23878,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788763721,
-      "symbol": "***",
+      "symbol": "wCRESBx",
       "tag": "Group2",
       "tokenAddress": "0x17f60586c770ae4fbd96ba534c0c15794af76969"
     },
@@ -123207,7 +123207,7 @@
       "id": 23881,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788763721,
-      "symbol": "***",
+      "symbol": "wCLINSx",
       "tag": "Group2",
       "tokenAddress": "0x182e3d3d58f60a778b659bf1b8a02f16367b3408"
     },
@@ -124187,7 +124187,7 @@
       "id": 23979,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788763816,
-      "symbol": "***",
+      "symbol": "wCPETCx",
       "tag": "Group2",
       "tokenAddress": "0x2dc2f6e163fe29fb2726337eb96bb7a7af8b8ada"
     },
@@ -124507,7 +124507,7 @@
       "id": 24011,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788763816,
-      "symbol": "***",
+      "symbol": "wSNDSCx",
       "tag": "Group2",
       "tokenAddress": "0x350cc720909d119276d814906b6f7604e0293ae4"
     },
@@ -124927,7 +124927,7 @@
       "id": 24053,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788763816,
-      "symbol": "***",
+      "symbol": "wICBCx",
       "tag": "Group2",
       "tokenAddress": "0x3eea09bc5e37299bfa61011dbcba9d03ce724d0b"
     },
@@ -125657,7 +125657,7 @@
       "id": 24126,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788763816,
-      "symbol": "***",
+      "symbol": "wCOVELx",
       "tag": "Group2",
       "tokenAddress": "0x50d013c0bd523006fa335c58c93162ba05486b75"
     },
@@ -126217,7 +126217,7 @@
       "id": 24182,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788763817,
-      "symbol": "***",
+      "symbol": "wPICOx",
       "tag": "Group2",
       "tokenAddress": "0x5c45ea78a4e23754d8689f7f879922cac6d7c881"
     },
@@ -127277,7 +127277,7 @@
       "id": 24288,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788763995,
-      "symbol": "***",
+      "symbol": "wCMERPx",
       "tag": "Group2",
       "tokenAddress": "0x7401fb0efe268984dc9d2337199ef91d56cd6646"
     },
@@ -128277,7 +128277,7 @@
       "id": 24388,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788763996,
-      "symbol": "***",
+      "symbol": "wCHONGx",
       "tag": "Group2",
       "tokenAddress": "0x8d331a96f7bcc7d92bf71683772072aa8371756c"
     },
@@ -129767,7 +129767,7 @@
       "id": 24537,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788764079,
-      "symbol": "***",
+      "symbol": "wCMENDx",
       "tag": "Group2",
       "tokenAddress": "0xb24ad06e01359cd730b2927ff159acb641e96221"
     },
@@ -130167,7 +130167,7 @@
       "id": 24577,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788764079,
-      "symbol": "***",
+      "symbol": "wCTINSx",
       "tag": "Group2",
       "tokenAddress": "0xb9685467339eb2bace0839620d6a18ea7e85ef4a"
     },
@@ -130927,7 +130927,7 @@
       "id": 24653,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788764079,
-      "symbol": "***",
+      "symbol": "wCRESMx",
       "tag": "Group2",
       "tokenAddress": "0xcb17830af114014be6d4fbfbec0cd31f7525ba7b"
     },
@@ -131147,7 +131147,7 @@
       "id": 24675,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788764079,
-      "symbol": "***",
+      "symbol": "wCRESLx",
       "tag": "Group2",
       "tokenAddress": "0xce232aad2243291e5c8110083da9f03693ce649d"
     },
@@ -131247,7 +131247,7 @@
       "id": 24685,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788764079,
-      "symbol": "***",
+      "symbol": "wCCONBx",
       "tag": "Group2",
       "tokenAddress": "0xcf2e3e0200082c84b96c79e06f0a612b6db6abc3"
     },
@@ -131867,7 +131867,7 @@
       "id": 24747,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788764079,
-      "symbol": "***",
+      "symbol": "wCLONPx",
       "tag": "Group2",
       "tokenAddress": "0xdc857e8f144b848af4d714c82c5b8673ceed3b0f"
     },
@@ -132677,7 +132677,7 @@
       "id": 24828,
       "lastModifiedBy": "admin",
       "lastModifiedTime": 1788764300,
-      "symbol": "***",
+      "symbol": "wCSHEEx",
       "tag": "Group2",
       "tokenAddress": "0xf08e56c2254c2609e798b8a69f64273bd45cd5d6"
     },
